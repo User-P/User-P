@@ -1,72 +1,182 @@
-<!-- ### Hi there 👋 -->
+\<!--
+&#x20; Pedro Angel | GitHub Profile README
+&#x20; Theme: Dark Tech / Midnight Engineering
+\-->
 
-<!--
-**User-P/User-P** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+\<div align="center">
 
-Here are some ideas to get you started:
+\<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&color=0:0B1120,50:102A43,100:164E63&height=200&section=header&text=PEDRO%20ANGEL&fontSize=48&fontColor=E2F3FF&fontAlignY=38&desc=FULL%20STACK%20DEVELOPER%20%7C%20CYBERSECURITY%20%7C%20AUTOMATION&descSize=13&descAlignY=58&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&color=0:0B1120,50:102A43,100:164E63\&height=200\&section=header\&text=PEDRO%20ANGEL\&fontSize=48\&fontColor=E2F3FF\&fontAlignY=38\&desc=FULL%20STACK%20DEVELOPER%20%7C%20CYBERSECURITY%20%7C%20AUTOMATION\&descSize=13\&descAlignY=58\&animation=fadeIn)" />
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+\<a href="[https://github.com/User-P](https://github.com/User-P)">
+&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Building+software+that+solves+real+problems.;Exploring+security+and+system+architecture.;Connecting+software%2C+infrastructure+and+IoT.;Always+learning.+Always+building](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=500\&size=18\&duration=3000\&pause=1000\&color=38BDF8\&center=true\&vCenter=true\&width=650\&lines=Building+software+that+solves+real+problems.;Exploring+security+and+system+architecture.;Connecting+software%2C+infrastructure+and+IoT.;Always+learning.+Always+building)." alt="Typing SVG" />
+\</a>
 
-<p align="center">
- <img width="100px" src="https://res.cloudinary.com/anuraghazra/image/upload/v1594908322/logo_ccswme.svg" align="center" alt="Github Readme Stats" />
- <h2 align="center">Profile</h2>
-</p>
+\<br/>
 
-### Hi there 👋 I'm [Pedro Angel](https://github.com/User-P)
+\<a href="[https://github.com/User-P](https://github.com/User-P)">
+&#x20; \<img src="[https://komarev.com/ghpvc/?username=User-P&style=flat-square&color=0EA5E9&label=PROFILE+VIEWS](https://komarev.com/ghpvc/?username=User-P\&style=flat-square\&color=0EA5E9\&label=PROFILE+VIEWS)" />
+\</a>
+\<img src="[https://img.shields.io/badge/Experience-7%2B%20Years-0EA5E9?style=flat-square](https://img.shields.io/badge/Experience-7%2B%20Years-0EA5E9?style=flat-square)" />
+\<img src="[https://img.shields.io/badge/Focus-Cybersecurity-8B5CF6?style=flat-square](https://img.shields.io/badge/Focus-Cybersecurity-8B5CF6?style=flat-square)" />
 
-<img src="https://komarev.com/ghpvc/?username=User-P" alt="User-P" />
+\</div>
 
-<div>
- <p>
-I am a web developer with the ability to build a web presence from scratch Expert in writing well-structured, testable and efficient code using current best practices in web development.
+---
 
-Fast learner, hard worker and team player.
+## `01` / ABOUT ME
 
-I have excellent coding skills as well as the ability to turn requirements into exciting online applications.
+I'm a **Full Stack Developer** with 7+ years of experience building software solutions, APIs and web applications.
 
-</p>
-</div>
+Since October 2025, I've also been working in **Cybersecurity**, focusing on security analysis and risk management.
 
-### Programming Languages 🌐
+My technical background combines software development, data platforms, infrastructure and automation. I enjoy understanding complex systems, solving engineering challenges and connecting different technologies to create practical solutions.
 
-| [<img src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/laravel/laravel.png" alt="Laravel" width="32">](https://laravel.com/) | [<img src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/php/php.png" alt="php" width="38">](https://php.net/) | [<img src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/react-native/react-native.png" alt="React-Native" width="32">](https://reactnative.dev/) | [<img src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/bootstrap/bootstrap.png" alt="Bootstrap" width="32">](https://getbootstrap.com/) | [<img src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/javascript/javascript.png" alt="jQuery" width="32">](https://www.javascript.com/) | [<img src= "https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/typescript/typescript.png" alt="TypeScript" width="32">](https://www.typescriptlang.org/) | 
-| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+```yaml
+developer:
+  name: Pedro Angel
+  role: Full Stack Developer
+  experience: 7+ years
+  location: Mexico
 
-### Tools 🛠️
+  focus:
+    - Full Stack Development
+    - Cybersecurity & Risk Analysis
+    - Automation & IoT
 
-| [<img src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/mysql/mysql.png" alt="mysql" width="32">](https://www.mysql.com/) | [<img src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/mongodb/mongodb.png" alt="firebase" width="32">](https://www.mongodb.com/es) | [<img src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/git/git.png" alt="Git" width="32">](https://git-scm.com/) | [<img src="https://logonoid.com/images/phpstorm-logo.png" alt="Phpstorm" width="32">](https://www.jetbrains.com/phpstorm/) | [<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Visual_Studio_Code_1.18_icon.svg/1200px-Visual_Studio_Code_1.18_icon.svg.png" alt="vscode" width="32">](https://code.visualstudio.com/) | [<img src="https://raw.githubusercontent.com/github/explore/7b8474be525e3f210d3c8d60a32beca4bfc2895b/topics/archlinux/archlinux.png" alt="ArchLinux" width="32">](https://archlinux.org/) | [<img src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/redis/redis.png" alt="Redis" width="32">](https://redis.io/) | many more... |
-| ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------ |
+  currently_exploring:
+    - AWS Cloud Architecture
+    - Intelligent Automation
+    - System Architecture
+```
 
-### Github Stats
+## `02` / ENGINEERING STACK
 
-[![Anand K. Mainali GitHub Stats](https://github-readme-stats.vercel.app/api?username=User-P&show_icons=true&count_private=true&theme=gruvbox)](https://github.com/User-P)
+### Backend & APIs
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=user-P&layout=compact&theme=gruvbox)](https://github.com/anuraghazra/github-readme-stats)
+\<p>   \<img src="[https://skillicons.dev/icons?i=php,laravel](https://skillicons.dev/icons?i=php,laravel)" /> \</p>
 
-[![willianrod's wakatime stats](https://github-readme-stats.vercel.app/api/wakatime?User-P=willianrod&layout=compact&theme=gruvbox))](https://github.com/anuraghazra/github-readme-stats)
+### Frontend & Mobile
 
-### Collaborations on GitHub
+\<p>   \<img src="[https://skillicons.dev/icons?i=vue,react,ts,js,tailwind](https://skillicons.dev/icons?i=vue,react,ts,js,tailwind)" /> \</p> \<p>   \<img src="[https://img.shields.io/badge/Inertia.js-9553E9?style=for-the-badge&logo=inertia&logoColor=white](https://img.shields.io/badge/Inertia.js-9553E9?style=for-the-badge\&logo=inertia\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/React%20Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB](https://img.shields.io/badge/React%20Native-20232A?style=for-the-badge\&logo=react\&logoColor=61DAFB)" /> \</p>
 
-[![ReadMe Card](https://github-readme-stats.vercel.app/api/pin/?username=B0nifaci0&repo=nailspotv2&theme=gruvbox)](https://github.com/B0nifaci0/nailspotv2)
+### Data & Analytics
 
-<!-- [![ReadMe Card](https://github-readme-stats.vercel.app/api/pin/?username=B0nifaci0&repo=Nailux-SYS&theme=gruvbox)](https://github.com/B0nifaci0/Nailux-SYS)
-[![ReadMe Card](https://github-readme-stats.vercel.app/api/pin/?username=B0nifaci0&repo=sinvj.online&theme=gruvbox)](https://github.com/B0nifaci0/sinvj.online) -->
+\<p>   \<img src="[https://skillicons.dev/icons?i=mysql,mongodb](https://skillicons.dev/icons?i=mysql,mongodb)" />   \<img src="[https://img.shields.io/badge/Cloudera-F96702?style=for-the-badge&logo=cloudera&logoColor=white](https://img.shields.io/badge/Cloudera-F96702?style=for-the-badge\&logo=cloudera\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Vertica-0073AA?style=for-the-badge](https://img.shields.io/badge/Vertica-0073AA?style=for-the-badge)" /> \</p>
 
-<h3> 🤝🏻 Connect with Me </h3>
+### Cloud, Infrastructure & Automation
 
-<p align="center">
-<!-- <a href="https://www.User-P.com.np" target="_blank"><img alt="Website" src="https://img.shields.io/badge/Website-www.User-P.com.np-blue?style=flat&logo=google-chrome"></a> -->
-<!-- <a href="https://www.linkedin.com/in/User-P/" target="_blank"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-@User-P-blue?style=flat&logo=linkedin"></a> -->
-<!-- <a href="https://stackoverflow.com/users/8519896/anand-mainali?tab=profile" target="_blank"><img alt="Stack Overflow" src="https://img.shields.io/badge/Stackoverflow-Anand%20Mainali-blue?style=flat&logo=stackoverflow"></a> -->
-<a href="mailto:anandmainali5@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-pruebitas.test@gmail.com-blue?style=flat&logo=gmail"></a>
-</p>
+\<p>   \<img src="[https://skillicons.dev/icons?i=linux,docker,aws,git,bash](https://skillicons.dev/icons?i=linux,docker,aws,git,bash)" />   \<img src="[https://img.shields.io/badge/Raspberry%20Pi-A22846?style=for-the-badge&logo=raspberrypi&logoColor=white](https://img.shields.io/badge/Raspberry%20Pi-A22846?style=for-the-badge\&logo=raspberrypi\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Home%20Assistant-18BCF2?style=for-the-badge&logo=homeassistant&logoColor=white](https://img.shields.io/badge/Home%20Assistant-18BCF2?style=for-the-badge\&logo=homeassistant\&logoColor=white)" /> \</p>
 
-⭐️ From [@User-P](https://github.com/User-P)
+---
+
+## `03` / AREAS OF EXPERTISE
+
+\<table> \<tr> \<td width="50%" valign="top">
+
+### ◈ Software Engineering
+
+- Full Stack Application Development
+- REST API Development
+- Backend Architecture
+- Modern Frontend Applications
+- Database Integration
+
+\</td> \<td width="50%" valign="top">
+
+### ◈ Cybersecurity
+
+- Security Analysis
+- Cybersecurity Risk Management
+- Data Analysis
+- Security-oriented Solutions
+- Technical Risk Assessment
+
+\</td> \</tr> \<tr> \<td width="50%" valign="top">
+
+### ◈ Automation & IoT
+
+- Home Automation
+- IoT Integrations
+- Docker-based Services
+- Raspberry Pi Ecosystems
+- Workflow Automation
+
+\</td> \<td width="50%" valign="top">
+
+### ◈ Cloud & Infrastructure
+
+- Linux Environments
+- AWS Cloud Services
+- Containerization
+- Infrastructure Management
+- Cloud Architecture
+
+\</td> \</tr> \</table>
+
+---
+
+## `04` / CURRENTLY BUILDING
+
+### ◈ JARVIS — Smart Home & Ambient Intelligence
+
+An ongoing personal exploration into building an intelligent home ecosystem.
+
+Combining **Home Assistant, Raspberry Pi, Docker, IoT devices and automation workflows** to create a connected environment with natural interaction, contextual awareness and intelligent device orchestration.
+
+**Vision:** Moving beyond traditional home automation towards an ambient intelligence ecosystem.
+
+---
+
+## `05` / CERTIFICATIONS & LEARNING
+
+\<table> \<tr> \<td width="60"> \<img src="[https://img.icons8.com/color/96/amazon-web-services.png](https://img.icons8.com/color/96/amazon-web-services.png)" width="48" /> \</td> \<td>
+
+**AWS Certified Cloud Practitioner**
+
+\<sub>Certification achieved · Amazon Web Services\</sub>
+
+\</td> \<td align="right"> \<img src="[https://img.shields.io/badge/CERTIFIED-16A34A?style=flat-square](https://img.shields.io/badge/CERTIFIED-16A34A?style=flat-square)" /> \</td> \</tr> \<tr> \<td> \<img src="[https://img.icons8.com/color/96/amazon-web-services.png](https://img.icons8.com/color/96/amazon-web-services.png)" width="48" /> \</td> \<td>
+
+**AWS Certified Solutions Architect – Associate**
+
+\<sub>Currently preparing · AWS Cloud Architecture\</sub>
+
+\</td> \<td align="right"> \<img src="[https://img.shields.io/badge/IN%20PROGRESS-F59E0B?style=flat-square](https://img.shields.io/badge/IN%20PROGRESS-F59E0B?style=flat-square)" /> \</td> \</tr> \</table>
+
+---
+
+## `06` / GITHUB ANALYTICS
+
+\<div align="center">
+
+\<a href="[https://github.com/User-P](https://github.com/User-P)"> \<img height="170" src="[https://github-readme-stats.vercel.app/api?username=User-P&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=User-P\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" /> \</a>
+
+\<a href="[https://github.com/User-P](https://github.com/User-P)"> \<img height="170" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=User-P&layout=compact&theme=tokyonight&hide_border=true&langs_count=8](https://github-readme-stats.vercel.app/api/top-langs/?username=User-P\&layout=compact\&theme=tokyonight\&hide_border=true\&langs_count=8)" /> \</a>
+
+\<br/>
+
+\<img width="90%" src="[https://streak-stats.demolab.com?user=User-P&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=User-P\&theme=tokyonight\&hide_border=true)" />
+
+\</div>
+
+---
+
+## `07` / CONNECT
+
+I'm always interested in connecting with developers, exchanging technical ideas and exploring opportunities around software engineering, cybersecurity and automation.
+
+\<div align="center">
+
+\<a href="[https://github.com/User-P](https://github.com/User-P)"> \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" /> \</a>
+
+\<!-- Add LinkedIn and professional email when available -->
+
+\<br/>\<br/>
+
+**BUILD · SECURE · AUTOMATE · INNOVATE**
+
+\<sub>Engineering is not just about writing code. It's about understanding systems and making them better.\</sub>
+
+\<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&color=0:164E63,50:102A43,100:0B1120&height=110&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:164E63,50:102A43,100:0B1120\&height=110\&section=footer)" />
+
+\</div>
