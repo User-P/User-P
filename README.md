@@ -218,11 +218,11 @@ Combining **Home Assistant, Raspberry Pi, Docker, IoT devices and automation wor
 <div align="center">
 
 <a href="https://github.com/User-P">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=User-P&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Statistics" />
+  <img height="180" src="https://github-stats-extended.vercel.app/api?username=User-P&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Statistics" />
 </a>
 
 <a href="https://github.com/User-P">
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=User-P&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Most Used Languages" />
+  <img height="180" src="https://github-stats-extended.vercel.app/api/top-langs/?username=User-P&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Most Used Languages" />
 </a>
 
 <br/><br/>
